@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: black;
+            color: white;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            background-image: url("https://cdn.wallpapersafari.com/24/74/zgeTuV.jpg");
+            background-repeat: no-repeat;
+            background-size: contain;
+            
+        }
+        .container{
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+        }
+        header{
+            color: red;
+            display: flex;
+            justify-content: space-between;
+            margin-left: 150px;
+            margin-right: 160px;
+        }
+        .sign{
+            background-color: red;
+            color: white;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 5px;
+            cursor:progress;
+            border-radius: 4px;
+        }
+        .menu select{
+            border-color: white;
+            background: black;
+            color: white;
+            border: none;
+            padding: 6px 12px;
+            font-size: 15px;
+            margin-bottom: 12px;
+            
+        }
+       .sam{
+        text-align: center;
+        margin: 48px 0px 32px;
+
+       }
+       .sam h1{
+        font-size: 4.5rem;
+        margin: 16px 0;
+         font-family: Verdana, Geneva, Tahoma, sans-serif;
+       }
+       .sam p {
+  font-size: 1.5rem;
+  margin-bottom: 24px;
+  font-family: 'Times New Roman';
+}
+.email{
+    color: white;
+    padding: 12px 13px;
+    font-size: 1rem;
+    border-radius: 5px;
+    width: 300px;
+    background: black;
+}
+.start{
+    background-color: red;
+    color: white;
+    padding: 15px 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: progress;
+    width: 200px;
+    font-size:larger;
+    
+}
+.trend{
+    max-width:1200px;
+    margin:40px auto;
+    padding:20px;
+
+}
+.sec-title h1 {
+    font-size: xx-large;
+    margin:6px 0 18px;
+    font-weight:1500px;
+    
+    color:white;
+    
+}
+.poster-row{
+    display: flex;
+    gap: 22px;
+    
+    align-items: flex-start;
+    overflow-x: auto;
+    padding-bottom: 12px;
+    scroll-behavior: smooth;
+    cursor: pointer;
+}
+.poster{
+    position:relative;
+    min-width:190px;
+    
+    width:170px;
+    aspect-ratio:2/3;
+    
+    
+    background-size:cover;
+    background-position:center;
+    
+    transform-origin:center;
+    
+    cursor:pointer;
+}
+.badge{
+    position:absolute; 
+    left:8px;
+    bottom:8px;
+    font-weight:800;
+    font-size:65px;
+    border-color: black;
+
+   
+    color:white;
+    
+    text-shadow: 0 5px 0 black;
+    
+}
+.bottom-note{
+    margin-top:18px;
+    color:white;
+    font-size:25px;
+
+}
+.reasons{
+   text-align: center;
+  padding: 50px 20px;
+  /* width: 100%; */
+
+
+}
+.cards
+{
+
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+
+}
+.card{
+    background: linear-gradient(135deg, #4a2dff 40%, #3b3569 100%);
+    
+    border-radius: 10px;
+    padding: 25px;
+    width: 250px;
+    transition: transform 0.3s;
+    box-shadow: 0.3s;
+}
+.card h3{
+    font-size: xx-large;
+  color:white;
+  margin-bottom: 10px;
+}
+.card p{
+    color: white;
+    font-size: larger;
+    line-height: normal;
+
+}
+.faq {
+  margin-top: 40px;
+  font-size: xx-large;
+  color: white;
+  margin-left: 0px;
+  /* padding: 15px; */
+  display: inline-block;
+  border-radius: 5px;
+}
+.feq-container{
+    max-width: 700px;
+    width: 90%;
+    margin-top: 50px;
+}
+.feq-container h2{
+    text-align: left;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+.feq-item{
+    background-color: black;
+    margin-bottom: 10px;
+    border-radius: 4px;
+    overflow: hidden;
+    
+}
+.feq-question{
+    width: 100%;
+    background: black;
+    color: white;
+    text-align: justify;
+    border: none;
+    outline: none;
+    left: 15px;
+    
+    
+    font-size: xx-large;
+    cursor: pointer;
+    display: flex;
+    padding: 10px;
+    justify-content: space-between;
+    align-items: center;
+}
+.feq-question:hover{
+    background-color:rgb(59, 57, 57);
+}
+.feq-answer{
+max-height: 0;
+overflow: hidden;
+background-color:gray;
+transition: 0.4s ease;
+padding: 0 20px;
+}
+.feq-answer{
+    margin: 15px 0;
+    line-height: 1.5px;
+    color: white;
+}
+.plus {
+    font-size: 1.5rem;
+    margin-left: 20px;
+    color: white;
+    font-weight: bold;
+}
+.footer-main {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+.main {
+    text-align: center;
+    margin-top: 60px;
+}
+.email-form {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+.email-form input[type=email] {
+    padding: 10px;
+    width: 320px;
+    border: none;
+    border-radius: 4px 0 0 4px;
+    font-size: 16px;
+}
+.email-form button {
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 10px 24px;
+    border-radius: 0 4px 4px 0;
+    font-size: 16px;
+    cursor: pointer;
+}
+.helpline {
+    margin-top: 24px;
+    font-size: 16px;
+}
+.helpline span {
+    text-decoration: underline;
+    font-weight: bold;
+}
+footer {
+    background: none;
+    margin-top: 50px;
+}
+.footer-columns {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    margin-bottom: 24px;
+}
+.column {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.column a {
+    color: lightgray;
+    text-decoration: underline;
+    font-size: 15px;
+}
+.footer-bottom {
+    text-align: left;
+    margin-left: 10%;
+    margin-top: 16px;
+}
+.footer-bottom select {
+    background: #222;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+.footer-bottom p {
+    color: whitesmoke;
+    font-size: 14px;
+    margin: 4px 0;
+}
+.recaptcha {
+    font-size: 12px;
+    color: blue;
+}
+#id1{
+    color: blue;
+
+}
+
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>NETFLIX</h1>
+            <div class="menu">
+                <select>
+                    <option value="">ENGLISH</option>
+                    <option value="">HINDI</option>
+                   
+                </select>
+                  <button class="sign">Sign-in</button>
+            </div>
+        </header>
+        <main>
+            <section class="sam">
+                <h1>Unlimited movies, <br>TV shows and more</h1>
+                <p>Starting at 149/-. Cancel anytime.</p>
+                <p>ready to watch?Enter your email to create or restart your membership.</p>
+                <input type="email" placeholder="Email address" class="email">
+                <button class="start"> Get Started > </button>
+            </section>
+        </main>
+        <article>
+            <div class="trend">
+                <h1 class="sec-title">Trending Now</h1>
+                <div class="poster-row">
+                    <div class="poster" style="background-image: url('https://th.bing.com/th/id/OSK.NwJvuLRWpVT6TvnfOjmzS5wu1JEmJFdwg5IoXkBIHwI?w=160&h=238&c=4&rs=1&qlt=80&o=6&pid=SANGAM');">
+                        <div class="badge">1</div>
+                    </div>
+                   <div class="poster" style="background-image: url('https://th.bing.com/th/id/OSK.wyEJ1dkeSHf5FuzvjwD6tqFadLddOFmFe_H804zxNRc?w=160&h=238&c=4&rs=1&qlt=80&o=6&pid=SANGAM');">
+                    <div class="badge">2</div>
+                   </div>
+                   <div class="poster" style="background-image: url('https://th.bing.com/th/id/OSK.bvtf0zz-QwSOD4kwq2qf_NprTMPTAAXeSSrfSq2ql7E?w=160&h=238&c=4&rs=1&qlt=80&o=6&pid=SANGAM');">
+                    <div class="badge">3</div>
+                   </div>
+                   <div class="poster" style="background-image: url('https://th.bing.com/th/id/OSK.42T1TYpQExxVzFeWMP_ND5ndQ9WhMe6TyP6XYo-CSic?w=160&h=238&c=4&rs=1&qlt=80&o=6&pid=SANGAM');">
+                    <div class="badge">4</div>
+                   </div>
+                   <div class="poster" style="background-image: url('https://th.bing.com/th/id/OSK.0THj7cUeBQfZpcHmRB1NyH3FgbEcq1NC1VXghLApbIw?w=160&h=238&c=4&rs=1&qlt=80&o=6&pid=SANGAM');">
+                    <div class="badge">5</div>
+                  </div>
+                  <div class="poster" style="background-image: url('https://th.bing.com/th/id/OSK.VxsAnWhH27wrU7B04StQa9GITRNHvFGpbq3yRbJPvpo?w=160&h=238&c=4&rs=1&qlt=80&o=6&pid=SANGAM');">
+                    <div class="badge">6</div>
+                  </div>
+                  <div class="poster" style="background-image: url('https://th.bing.com/th/id/OSK.nc9vFC573RVGRr7AuQzCBGdUoq_2nmVZm2Yg6kxuosg?w=160&h=238&c=4&rs=1&qlt=80&o=6&pid=SANGAM');">
+                    <div class="badge">7</div>
+                  </div>
+                  <div class="poster" style="background-image: url('https://th.bing.com/th/id/OSK._NhsHqUEIQDnSuuKsm4HCvBzGJjBcTkptB1VS4t0JjM?w=160&h=238&c=4&rs=1&qlt=80&o=6&pid=SANGAM');">
+                    <div class="badge">8</div>
+                  </div>
+                  <div class="poster" style="background-image: url('https://th.bing.com/th/id/OSK.MllH_njm3DHfgh-HSd9E_p07UDhjqLlHG_nbAk_i6ng?w=160&h=238&c=4&rs=1&qlt=80&o=6&pid=SANGAM');">
+                    <div class="badge">9</div>
+                  </div>
+                  <div class="poster" style="background-image: url('https://th.bing.com/th/id/OSK.u8tCkjox-VVe0qQuUnZuzr25h-Mk1loU9nmzv7aaGJ8?w=160&h=238&c=4&rs=1&qlt=80&o=6&pid=SANGAM');">
+                    <div class="badge">10</div>
+                  </div>
+                  
+                </div>
+                <div class="bottom-note">More reasons to join</div>
+
+             
+            </div>
+                
+            </div>
+
+        </article>
+        <section class="reasons">
+    <div class="cards">
+        <div class="card">
+            <h3>Enjoy on your TV</h3>
+            <p>Watch on smart TVs, PlayStation, Xbox, Chromecast, Apple TV, Blu-ray players and more.</p>
+        </div>
+        <div class="card">
+            <h3>Download your shows to watch offline</h3>
+            <p>Save your favourites easily and always have something to watch.</p>
+        </div>
+        <div class="card">
+            <h3>Watch everywhere</h3>
+            <p>Stream unlimited movies and TV shows on your phone, tablet, laptop, and TV.</p>
+        </div>
+        <div class="card">
+            <h3>Create profiles for kids</h3>
+            <p>Send kids on adventures with their favourite characters in a space made just for them — free with your membership.</p>
+        </div>
+    </div>
+   
+    </section>
+
+     <div class="feq-container">
+        <h2>Frequently Asked Questions</h2>
+        <div class="feq-item">
+            <button class="feq-question">What is Netflix?<span class="plus">+</span></button>
+            <div class="feq-answer">
+                <p>Netflix is a streaming service that offers a wide variety of award-winning TV shows, movies, anime, documentaries and more – on thousands of internet-connected devices.
+
+You can watch as much as you want, whenever you want, without a single ad – all for one low monthly price. There's always something new to discover, and new TV shows and movies are added every week!</p>
+            </div>
+        </div>
+        <div class="feq-item">
+            <button class="feq-question">How much does Netflix cost?<span class="plus">+</span></button>
+            <div class="feq-answer">
+                <p>Watch Netflix on your smartphone, tablet, Smart TV, laptop, or streaming device, all for one fixed monthly fee. Plans range from ₹149 to ₹649 a month. No extra costs, no contracts.</p>
+            </div>
+        </div>
+        <div class="feq-item">
+            <button class="feq-question">Where can I watch?<span class="plus">+</span></button>
+            <div class="feq-answer">
+                <p>Watch anywhere, anytime. Sign in with your Netflix account to watch instantly on the web at netflix.com from your personal computer or on any internet-connected device that offers the Netflix app, including smart TVs, smartphones, tablets, streaming media players and game consoles.
+
+You can also download your favourite shows with the iOS or Android app. Use downloads to watch while you're on the go and without an internet connection. Take Netflix with you anywhere.</p>
+            </div>
+        </div>
+        <div class="feq-item">
+            <button class="feq-question">How do I cancel?<span class="plus">+</span></button>
+            <div class="feq-answer">
+                <p>Netflix is flexible. There are no annoying contracts and no commitments. You can easily cancel your account online in two clicks. There are no cancellation fees – start or stop your account anytime.</p>
+            </div>
+        </div>
+        <div class="feq-item">
+            <button class="feq-question">What can I watch on Netflix?<span class="plus">+</span></button>
+            <div class="feq-answer">
+                <p>Netflix has an extensive library of feature films, documentaries, shows, anime, award-winning Netflix originals, and more. Watch as much as you want, anytime you want.</p>
+            </div>
+        </div>
+        <div class="feq-item">
+            <button class="feq-question">Is Netflix good for kids?<span class="plus">+</span></button>
+            <div class="feq-answer">
+                <p>The Netflix Kids experience is included in your membership to give parents control while kids enjoy family-friendly TV shows and films in their own space.
+
+Kids profiles come with PIN-protected parental controls that let you restrict the maturity rating of content kids can watch and block specific titles you don’t want kids to see.</p>
+            </div>
+        </div>
+     </div>
+    <div class="footer-main">
+        <div class="main">
+            <h2>Ready to watch? Enter your email to create or restart your membership.</h2>
+            <form class="email-form">
+                <input type="email" placeholder="Email address" required>
+                <button type="submit">Get Started</button>
+            </form>
+            <p class="helpline">Questions? Call <span>000-800-919-1743</span></p>
+        </div>
+        <footer>
+            <div class="footer-columns">
+                <div class="column">
+                    <a href="#">FAQ</a><br>
+                    <a href="#">Investor Relations</a><br>
+                    <a href="#">Privacy</a><br>
+                    <a href="#">Speed Test</a>
+                </div>
+                 <div class="column">
+                    <a href="#">Help Centre</a><br>
+                    <a href="#">Jobs</a><br>
+                    <a href="#">Cookie Preferences</a><br>
+                    <a href="#">Legal Notices</a>
+                </div>
+                <div class="column">
+                    <a href="#">Account</a><br>
+                    <a href="#">Ways to Watch</a><br>
+                    <a href="#">Corporate Information</a><br>
+                    <a href="#">Only on Netflix</a>
+                </div>
+                <div class="column">
+                    <a href="#">Media Centre</a><br>
+                    <a href="#">Terms of Use</a><br>
+                    <a href="#">Contact Us</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <select>
+                    <option>English</option>
+                    <option>Hindi</option>
+                </select>
+                <p>Netflix India</p>
+                <br>
+                <br>
+                <p class="recaptcha">This page is protected by Google reCAPTCHA to ensure you're not a bot. <a href="" id="id1">learn more</a></p>
+            </div>
+        </footer>
+    </div>
+
+    
+        
+    </div>
+</body>
+</html>
